@@ -1,1 +1,1 @@
-baho-news
+baho-news.com
