@@ -1,0 +1,11 @@
+MISE EN LIGNE SUR RENDER (depuis un ordinateur)
+1. Créez un compte gratuit sur github.com.
+2. Cliquez sur "New repository", nom : baho-news, choisissez Private, puis "Create".
+3. Cliquez sur "uploading an existing file" et glissez TOUT le contenu du dossier
+   (public, server.js, package.json, render.yaml, .gitignore, .env.example...).
+   N'envoyez JAMAIS le fichier .env. Cliquez "Commit changes".
+4. Créez un compte sur render.com avec "Sign in with GitHub".
+5. New > Blueprint > choisissez le dépôt baho-news > Apply.
+6. Quand Render demande ADMIN_PASSWORD, saisissez un mot de passe long et personnel.
+7. Après quelques minutes, ouvrez l'adresse en onrender.com et connectez-vous (admin).
+Limites : le plan gratuit se met en veille après 15 min sans visite, et la base gratuite expire.
